@@ -1,0 +1,198 @@
+.productdisplay--flora,
+.productdisplay--flora * {
+  box-sizing: border-box;
+}
+
+.productdisplay--flora {
+  width: min(1240px, 92%);
+  margin: 40px auto 72px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.productdisplay--flora .productdisplay-left {
+  display: flex;
+  gap: 16px;
+}
+
+.productdisplay--flora .productdisplay-img-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.productdisplay--flora .productdisplay-img-list img {
+  width: 84px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #fdf2f8;
+  border: 1.5px solid rgba(225, 29, 116, 0.18);
+  cursor: pointer;
+}
+
+.productdisplay--flora .productdisplay-img-list img.active-thumb,
+.productdisplay--flora .productdisplay-img-list img:hover {
+  border-color: #c92a76;
+}
+
+.productdisplay--flora .productdisplay-img {
+  flex: 1;
+  border-radius: 28px;
+  padding: 24px;
+  background: linear-gradient(145deg, #fff9fc 0%, #f5f0ff 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 18px 40px rgba(136, 19, 77, 0.08);
+}
+
+.productdisplay--flora .productdisplay-main-img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  border-radius: 18px;
+}
+
+.productdisplay--flora .productdisplay-right {
+  border-radius: 28px;
+  padding: 36px 38px;
+  background: linear-gradient(155deg, #fffdfb 0%, #fdf2f8 65%, #f5f0ff 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 18px 40px rgba(136, 19, 77, 0.08);
+}
+
+.productdisplay--flora .productdisplay-eyebrow {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #c92a76;
+  background: #ffffff;
+  border: 1px solid rgba(225, 29, 116, 0.22);
+}
+
+.productdisplay--flora .productdisplay-right h1 {
+  margin: 14px 0 10px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 3.4vw, 2.85rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: #4a1530;
+}
+
+.productdisplay--flora .productdisplay-right-stars {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c92a76;
+  font-size: 0.95rem;
+}
+
+.productdisplay--flora .productdisplay-right-stars p {
+  margin: 0;
+  color: #6b3b52;
+  font-size: 0.88rem;
+}
+
+.productdisplay--flora .productdisplay-right-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.productdisplay--flora .productdisplay-right-price-new {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #c92a76;
+}
+
+.productdisplay--flora .productdisplay-right-price-old {
+  font-size: 1.15rem;
+  color: #a0768a;
+  text-decoration: line-through;
+}
+
+.productdisplay--flora .productdisplay-right-description {
+  margin: 0 0 26px;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #6b3b52;
+}
+
+.productdisplay--flora .productdisplay-right-size h2 {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4a1530;
+}
+
+.productdisplay--flora .productdisplay-right-sizes {
+  display: flex;
+  gap: 10px;
+}
+
+.productdisplay--flora .productdisplay-right-sizes button {
+  width: 48px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid rgba(225, 29, 116, 0.25);
+  background: #ffffff;
+  color: #4a1530;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.productdisplay--flora .productdisplay-right-sizes button.active,
+.productdisplay--flora .productdisplay-right-sizes button:hover {
+  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.productdisplay--flora .productdisplay-add-btn {
+  margin-top: 28px;
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(225, 29, 116, 0.24);
+}
+
+.productdisplay--flora .productdisplay-meta {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(225, 29, 116, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.productdisplay--flora .productdisplay-right-category {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b3b52;
+}
+
+.productdisplay--flora .productdisplay-right-category span {
+  font-weight: 700;
+  color: #4a1530;
+}
+
+@media (max-width: 960px) {
+  .productdisplay--flora {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

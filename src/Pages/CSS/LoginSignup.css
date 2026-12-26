@@ -1,0 +1,202 @@
+.loginsignup,
+.loginsignup * {
+  box-sizing: border-box;
+}
+
+.loginsignup {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px 72px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 182, 213, 0.45), transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(216, 180, 254, 0.5), transparent 44%),
+    radial-gradient(circle at 50% 90%, rgba(254, 215, 226, 0.42), transparent 50%),
+    linear-gradient(135deg, #fff8fb 0%, #fdf2f8 45%, #f5f0ff 100%);
+}
+
+.loginsignup-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 44px 40px 38px;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(255, 192, 220, 0.35), transparent 55%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(252, 231, 243, 0.72));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1.5px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 22px 54px rgba(136, 19, 77, 0.1),
+    0 4px 16px rgba(168, 85, 247, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.loginsignup-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.loginsignup-badge {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #c92a76;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(225, 29, 116, 0.2);
+}
+
+.loginsignup-header h1 {
+  margin: 0 0 8px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.35rem;
+  font-weight: 600;
+  line-height: 1.15;
+  background: linear-gradient(120deg, #5a1836 10%, #c92a76 62%, #8b3dff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.loginsignup-header p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #6b3b52;
+}
+
+.loginsignup-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.loginsignup-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.loginsignup-input-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #5a1836;
+  padding-left: 6px;
+}
+
+.loginsignup-input-group input {
+  width: 100%;
+  height: 50px;
+  padding: 0 18px;
+  border-radius: 16px;
+  border: 1.5px solid rgba(225, 29, 116, 0.18);
+  background: rgba(255, 255, 255, 0.85);
+  color: #4a1530;
+  font-size: 0.96rem;
+  outline: none;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.loginsignup-input-group input::placeholder {
+  color: #b48aa0;
+}
+
+.loginsignup-input-group input:focus {
+  background: #ffffff;
+  border-color: rgba(225, 29, 116, 0.55);
+  box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.12);
+}
+
+.loginsignup-agree {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 2px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #6b3b52;
+  cursor: pointer;
+}
+
+.loginsignup-agree input[type='checkbox'] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: #c92a76;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.loginsignup-agree strong {
+  color: #5a1836;
+  font-weight: 600;
+}
+
+.loginsignup-btn {
+  margin-top: 8px;
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
+  box-shadow:
+    0 12px 26px rgba(225, 29, 116, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.loginsignup-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 16px 34px rgba(225, 29, 116, 0.32),
+    0 4px 14px rgba(168, 85, 247, 0.22);
+}
+
+.loginsignup-btn:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.loginsignup-toggle {
+  margin: 22px 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+  color: #6b3b52;
+}
+
+.loginsignup-toggle span {
+  color: #c92a76;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.loginsignup-toggle span:hover {
+  color: #8b3dff;
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .loginsignup {
+    padding: 36px 16px 52px;
+  }
+
+  .loginsignup-container {
+    padding: 34px 22px 30px;
+    border-radius: 26px;
+  }
+
+  .loginsignup-header h1 {
+    font-size: 2rem;
+  }
+}

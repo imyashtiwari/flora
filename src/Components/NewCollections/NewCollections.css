@@ -1,0 +1,104 @@
+.new-collections,
+.new-collections * {
+  box-sizing: border-box;
+}
+
+.new-collections {
+  width: 100%;
+  max-width: 1320px;
+  margin: 72px auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.new-collections h1 {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 3.2vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #2b1622;
+  text-align: center;
+}
+
+.new-collections hr {
+  width: 140px;
+  height: 4px;
+  margin: 4px 0 24px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #e11d74 0%, #c084fc 100%);
+}
+
+.collections {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.collections > .item {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.collections .item img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.collections .item p {
+  margin: 10px 0 6px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Large laptops / small desktops */
+@media (max-width: 1200px) {
+  .collections {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  .new-collections {
+    margin: 56px auto;
+    padding: 0 18px;
+  }
+
+  .collections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* Phones */
+@media (max-width: 540px) {
+  .new-collections {
+    margin: 44px auto;
+    padding: 0 14px;
+  }
+
+  .new-collections hr {
+    width: 100px;
+    margin-bottom: 18px;
+  }
+
+  .collections {
+    gap: 14px;
+  }
+}

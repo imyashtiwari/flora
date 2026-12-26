@@ -1,0 +1,40 @@
+.offer {
+  width: 100%;
+  max-width: 1360px;
+  margin: 24px auto 72px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.offer-image {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #e90665; 
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+}
+
+.offer-image img {
+  display: block;
+  width: 100%;
+  height: auto;        
+  max-height: 480px;
+  object-fit: contain; 
+}
+
+@media (max-width: 768px) {
+  .offer {
+    padding: 0 14px;
+    margin: 44px auto;
+  }
+
+  .offer-image {
+    border-radius: 18px;
+  }
+
+  .offer-image img {
+    max-height: none;
+  }
+}
