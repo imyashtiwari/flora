@@ -24,7 +24,7 @@ const Hero = () => {
       </div>
 
       <div className="hero-right">
-        <img src={Heroimage} alt="Hero image" />
+        <img src={Hero_image} alt="Flora seasonal collection" />
       </div>
     </div>
   );
