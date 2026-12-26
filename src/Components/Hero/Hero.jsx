@@ -2,7 +2,8 @@ import React from 'react';
 import './Hero.css';
 import heroHand from '../Assets/HERO-HAND.png';
 import rightArrow from '../Assets/right-arrow.png';
-import Heroimage from '../Assets/Hero_image.png';
+import Hero_image from '../Assets/Hero_image.png';
+
 
 const Hero = () => {
   return (
