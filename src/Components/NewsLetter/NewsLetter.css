@@ -5,200 +5,378 @@
 
 .newsletter {
   position: relative;
-  width: 100%;
+  isolation: isolate;
+  overflow: hidden;
+
+  width: calc(100% - 48px);
   max-width: 1180px;
-  margin: 72px auto 92px;
-  padding: 64px 48px;
+  margin: 76px auto 95px;
+  padding: 78px 48px 72px;
+
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 14px;
-  border-radius: 32px;
-  overflow: hidden;
-  background:
-    radial-gradient(circle at 12% 18%, rgba(255, 182, 213, 0.62), transparent 46%),
-    radial-gradient(circle at 88% 22%, rgba(216, 180, 254, 0.62), transparent 48%),
-    radial-gradient(circle at 50% 105%, rgba(244, 114, 182, 0.24), transparent 58%),
-    linear-gradient(135deg, rgba(255, 250, 252, 0.88), rgba(252, 231, 243, 0.76));
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1.5px solid rgba(255, 255, 255, 0.85);
-  box-shadow:
-    0 20px 48px rgba(136, 19, 77, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
-}
+  gap: 16px;
 
-/* Soft twinkling 4-point stars  */
-.newsletter::before,
-.newsletter::after {
-  content: '✦';
-  position: absolute;
-  pointer-events: none;
-  user-select: none;
-  animation: floraTwinkle 3.6s ease-in-out infinite;
+  border-radius: 34px;
+
+  background:
+    radial-gradient(
+      ellipse at 8% 8%,
+      rgba(255, 255, 255, 0.95),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 95% 10%,
+      rgba(199, 127, 150, 0.28),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 5% 100%,
+      rgba(234, 208, 216, 0.75),
+      transparent 42%
+    ),
+    linear-gradient(125deg, #fff7f4 0%, #f8e9ed 48%, #ead0d8 100%);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+
+  box-shadow:
+    0 24px 65px rgba(72, 29, 43, 0.11),
+    0 6px 22px rgba(129, 47, 74, 0.06),
+    inset 0 2px 0 rgba(255, 255, 255, 0.95);
 }
 
 .newsletter::before {
-  top: 26px;
-  left: 34px;
-  font-size: 1.5rem;
-  color: rgba(225, 29, 116, 0.42);
-  text-shadow:
-    84px 36px 0 rgba(168, 85, 247, 0.35),
-    36px 190px 0 rgba(244, 114, 182, 0.35);
+  content: "THE FLORA LETTER  ✧";
+
+  position: absolute;
+  top: 27px;
+  left: 38px;
+
+  color: rgba(72, 29, 43, 0.68);
+
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.23em;
+
+  pointer-events: none;
+  z-index: 1;
 }
 
 .newsletter::after {
-  content: '✧';
-  bottom: 28px;
-  right: 38px;
-  font-size: 1.65rem;
-  color: rgba(147, 51, 234, 0.42);
-  text-shadow:
-    -92px -44px 0 rgba(225, 29, 116, 0.32),
-    -42px -188px 0 rgba(251, 207, 232, 0.85);
-  animation-delay: -1.8s;
-}
+  content: "✿";
 
-@keyframes floraTwinkle {
-  0%, 100% {
-    opacity: 0.55;
-    transform: translateY(0) scale(0.95);
-  }
-  50% {
-    opacity: 1;
-    transform: translateY(-4px) scale(1.08);
-  }
+  position: absolute;
+  right: -22px;
+  bottom: -105px;
+
+  font-family: Georgia, serif;
+  font-size: 290px;
+  line-height: 1;
+
+  color: rgba(129, 47, 74, 0.07);
+
+  transform: rotate(-18deg);
+  pointer-events: none;
+  z-index: 0;
 }
 
 .newsletter h1 {
   position: relative;
   z-index: 1;
-  max-width: 760px;
+
+  max-width: 850px;
   margin: 0;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2rem, 3.8vw, 3.1rem);
-  font-weight: 600;
-  line-height: 1.12;
-  letter-spacing: -0.015em;
-  background: linear-gradient(120deg, #5a1836 10%, #c92a76 58%, #8b3dff 100%);
+
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.7rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+
+  background: linear-gradient(115deg, #481d2b 0%, #812f4a 52%, #c77f96 100%);
+
   -webkit-background-clip: text;
   background-clip: text;
+  -webkit-text-fill-color: transparent;
   color: transparent;
+
+  filter: drop-shadow(0 3px 5px rgba(72, 29, 43, 0.07));
+}
+
+.newsletter h1::after {
+  content: "♡";
+  display: block;
+
+  margin: 12px auto 0;
+
+  font-size: 23px;
+  line-height: 1;
+
+  background: linear-gradient(90deg, #812f4a, #c77f96);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .newsletter p {
   position: relative;
   z-index: 1;
-  max-width: 540px;
-  margin: 2px 0 14px;
-  font-size: 1.02rem;
-  line-height: 1.6;
-  color: #6b3b52;
-}
 
+  max-width: 550px;
+  margin: 0 0 18px;
+
+  color: #76505c;
+
+  font-size: 0.98rem;
+  font-weight: 450;
+
+  line-height: 1.85;
+  letter-spacing: 0.015em;
+}
 
 .newsletter > div {
   position: relative;
-  z-index: 1;
+  z-index: 2;
+
   width: 100%;
-  max-width: 620px;
-  padding: 6px;
+  max-width: 650px;
+
+  padding: 7px;
+
   display: flex;
   align-items: center;
-  gap: 8px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(225, 29, 116, 0.2);
-  box-shadow: 0 10px 26px rgba(136, 19, 77, 0.08);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  gap: 9px;
+
+  border-radius: 100px;
+
+  background: rgba(255, 255, 255, 0.88);
+
+  border: 1px solid rgba(129, 47, 74, 0.1);
+
+  box-shadow:
+    0 12px 35px rgba(72, 29, 43, 0.1),
+    0 2px 8px rgba(129, 47, 74, 0.04),
+    inset 0 1px 3px rgba(255, 255, 255, 0.95);
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .newsletter > div:focus-within {
-  border-color: rgba(225, 29, 116, 0.55);
-  box-shadow: 0 12px 30px rgba(225, 29, 116, 0.16);
+  border-color: rgba(129, 47, 74, 0.45);
+
+  box-shadow:
+    0 14px 38px rgba(72, 29, 43, 0.14),
+    0 0 0 3px rgba(199, 127, 150, 0.16);
 }
 
-.newsletter input[type='email'] {
+.newsletter input[type="email"] {
   flex: 1 1 auto;
   min-width: 0;
-  padding: 14px 22px;
-  border: none;
-  outline: none;
+
+  padding: 15px 23px;
+
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
   background: transparent;
-  font-size: 0.98rem;
-  color: #4a1530;
+
+  color: #481d2b;
+
+  font-family: inherit;
+  font-size: 0.96rem;
+  font-weight: 500;
+
+  letter-spacing: 0.015em;
 }
 
-.newsletter input[type='email']::placeholder {
-  color: #9d6b82;
+.newsletter input[type="email"]::placeholder {
+  color: #a77d8b;
+  opacity: 1;
+}
+
+.newsletter input[type="email"]:focus,
+.newsletter input[type="email"]:focus-visible {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 .newsletter button {
+  position: relative;
+  overflow: hidden;
+
   flex: 0 0 auto;
-  padding: 14px 32px;
-  border: none;
-  border-radius: 999px;
-  font-size: 0.96rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
-  color: #ffffff;
-  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
-  box-shadow: 0 10px 22px rgba(225, 29, 116, 0.28);
+
+  padding: 15px 35px;
+
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 100px;
+
+  background: linear-gradient(115deg, #481d2b 0%, #812f4a 55%, #a64b68 100%);
+
+  color: #fff7f4;
+
+  font-family: inherit;
+  font-size: 0.91rem;
+  font-weight: 700;
+
+  letter-spacing: 0.035em;
+
+  box-shadow:
+    0 7px 18px rgba(72, 29, 43, 0.23),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+
   cursor: pointer;
-  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    filter 0.3s ease;
+}
+
+.newsletter button::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: -120%;
+
+  width: 55%;
+  height: 100%;
+
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+
+  transform: skewX(-22deg);
+
+  transition: left 0.6s ease;
 }
 
 .newsletter button:hover {
-  transform: translateY(-1.5px);
-  box-shadow: 0 14px 28px rgba(225, 29, 116, 0.36);
-  filter: brightness(1.04);
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 27px rgba(72, 29, 43, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+
+  filter: brightness(1.12);
+}
+
+.newsletter button:hover::before {
+  left: 150%;
 }
 
 .newsletter button:active {
-  transform: translateY(0);
+  transform: scale(0.97);
 }
 
-/* Tablets */
+.newsletter button:focus-visible {
+  outline: 2px solid #812f4a;
+  outline-offset: 4px;
+}
+
 @media (max-width: 900px) {
   .newsletter {
-    margin: 56px 18px 72px;
-    padding: 48px 28px;
-    border-radius: 26px;
+    width: calc(100% - 36px);
+    margin: 60px auto 75px;
+    padding: 65px 30px 55px;
   }
 
-  .newsletter::before,
+  .newsletter h1 {
+    font-size: clamp(2.5rem, 5.5vw, 3.4rem);
+  }
+
   .newsletter::after {
-    display: none;
+    font-size: 210px;
   }
 }
 
-/* Phones */
 @media (max-width: 576px) {
   .newsletter {
-    margin: 42px 14px 60px;
-    padding: 36px 18px;
-    border-radius: 22px;
+    width: calc(100% - 28px);
+    margin: 45px auto 60px;
+    padding: 62px 19px 40px;
+    border-radius: 25px;
+    gap: 12px;
+  }
+
+  .newsletter::before {
+    top: 20px;
+    left: 20px;
+    font-size: 8px;
+  }
+
+  .newsletter::after {
+    right: -18px;
+    bottom: -40px;
+    font-size: 145px;
+  }
+
+  .newsletter h1 {
+    font-size: clamp(2.1rem, 8.5vw, 2.8rem);
+    line-height: 1.12;
+  }
+
+  .newsletter h1::after {
+    font-size: 19px;
+    margin-top: 10px;
+  }
+
+  .newsletter p {
+    max-width: 340px;
+    margin: 0 0 12px;
+    font-size: 0.87rem;
+    line-height: 1.75;
   }
 
   .newsletter > div {
     flex-direction: column;
-    padding: 10px;
+    gap: 5px;
+    padding: 8px;
     border-radius: 22px;
-    gap: 10px;
   }
 
-  .newsletter input[type='email'] {
+  .newsletter input[type="email"] {
     width: 100%;
+    padding: 14px 12px;
     text-align: center;
-    padding: 12px 16px;
+    font-size: 0.9rem;
   }
 
   .newsletter button {
     width: 100%;
-    padding: 13px 20px;
+    padding: 14px 20px;
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .newsletter {
+    padding: 58px 15px 35px;
+  }
+
+  .newsletter h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .newsletter *,
+  .newsletter *::before,
+  .newsletter *::after {
+    animation: none !important;
+    transition: none !important;
   }
 }

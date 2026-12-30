@@ -362,7 +362,6 @@
   .checkout-page select,
   .checkout-page textarea,
   .checkout-page button {
-    -webkit-appearance: none;
     border-radius: 16px;
   }
 }

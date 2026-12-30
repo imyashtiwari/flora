@@ -17,11 +17,13 @@
   max-height: 400px;
   object-fit: cover;
   margin: 28px auto 36px;
+
   border-radius: 30px;
-  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(234, 208, 216, 0.8);
+
   box-shadow:
-    0 18px 44px rgba(136, 19, 77, 0.1),
-    0 2px 10px rgba(168, 85, 247, 0.08);
+    0 18px 44px rgba(72, 29, 43, 0.11),
+    0 2px 10px rgba(129, 47, 74, 0.06);
 }
 
 /* Top Filter / Sort Bar */
@@ -31,58 +33,83 @@
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
+
   margin: 0 0 34px;
   padding: 16px 26px;
+
   border-radius: 999px;
-  background:
-    linear-gradient(135deg, rgba(255, 250, 252, 0.88), rgba(252, 231, 243, 0.72));
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 247, 244, 0.96),
+    rgba(234, 208, 216, 0.55)
+  );
+
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1.5px solid rgba(255, 255, 255, 0.88);
+
+  border: 1.5px solid rgba(129, 47, 74, 0.1);
+
   box-shadow:
-    0 10px 28px rgba(136, 19, 77, 0.06),
-    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+    0 10px 28px rgba(72, 29, 43, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
 }
 
 .shopcategory-indexSort p {
   margin: 0;
+
   font-size: 0.96rem;
-  color: #6b3b52;
+  color: #76505c;
+
   letter-spacing: 0.02em;
 }
 
 .shopcategory-indexSort p span {
   font-weight: 600;
-  color: #4a1530;
+  color: #481d2b;
 }
 
+/* Sort Button */
 .shopcategory-sort {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+
   padding: 10px 22px;
+
   border-radius: 999px;
+
   font-size: 0.92rem;
   font-weight: 500;
-  color: #5a1836;
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid rgba(225, 29, 116, 0.22);
+
+  color: #481d2b;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  border: 1px solid rgba(129, 47, 74, 0.22);
+
   cursor: pointer;
+
   transition: all 0.25s ease;
 }
 
 .shopcategory-sort img {
   width: 12px;
   height: 12px;
+
   object-fit: contain;
+
   transition: transform 0.25s ease;
 }
 
 .shopcategory-sort:hover {
-  color: #ffffff;
-  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
+  color: #fff7f4;
+
+  background: linear-gradient(135deg, #481d2b 0%, #812f4a 100%);
+
   border-color: transparent;
-  box-shadow: 0 8px 20px rgba(225, 29, 116, 0.24);
+
+  box-shadow: 0 8px 20px rgba(72, 29, 43, 0.22);
 }
 
 .shopcategory-sort:hover img {
@@ -97,39 +124,65 @@
   gap: 28px;
 }
 
-/* Product Card Styling inside ShopCategory */
+/* Product Card */
 .shopcategory-products .item {
   width: 100%;
+
   padding: 14px 14px 18px;
+
   border-radius: 26px;
   overflow: hidden;
+
   background:
-    radial-gradient(circle at 15% 10%, rgba(255, 182, 213, 0.35), transparent 55%),
-    linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(252, 231, 243, 0.65));
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(234, 208, 216, 0.55),
+      transparent 55%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.96),
+      rgba(255, 247, 244, 0.95)
+    );
+
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1.5px solid rgba(255, 255, 255, 0.9);
+
+  border: 1.5px solid rgba(129, 47, 74, 0.1);
+
   box-shadow:
-    0 12px 30px rgba(136, 19, 77, 0.07),
+    0 12px 30px rgba(72, 29, 43, 0.07),
     inset 0 1px 0 rgba(255, 255, 255, 0.95);
-  transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
+
+  transition:
+    transform 0.32s ease,
+    box-shadow 0.32s ease,
+    border-color 0.32s ease;
+
   cursor: pointer;
 }
 
 .shopcategory-products .item:hover {
   transform: translateY(-7px);
-  border-color: rgba(236, 72, 153, 0.38);
+
+  border-color: rgba(199, 127, 150, 0.65);
+
   box-shadow:
-    0 20px 42px rgba(190, 24, 93, 0.14),
-    0 4px 14px rgba(168, 85, 247, 0.12);
+    0 20px 42px rgba(72, 29, 43, 0.14),
+    0 4px 14px rgba(129, 47, 74, 0.08);
 }
 
+/* Product Images */
 .shopcategory-products .item img {
   width: 100%;
   aspect-ratio: 3 / 4;
+
   object-fit: cover;
+
   border-radius: 18px;
+
   display: block;
+
   transition: transform 0.45s ease;
 }
 
@@ -137,67 +190,190 @@
   transform: scale(1.03);
 }
 
+/* Product Name */
 .shopcategory-products .item p {
   margin: 14px 4px 8px;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+
+  font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.16rem;
   font-weight: 600;
+
   line-height: 1.35;
-  color: #4a1530;
+
+  color: #481d2b;
+
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+
   -webkit-box-orient: vertical;
+
   overflow: hidden;
+
+  transition: color 0.25s ease;
 }
 
+.shopcategory-products .item:hover p {
+  color: #812f4a;
+}
+
+/* Product Prices */
 .shopcategory-products .item-prices {
   display: flex;
   align-items: center;
   gap: 12px;
+
   margin: 0 4px;
 }
 
 .shopcategory-products .item-price-new {
   font-size: 1.05rem;
   font-weight: 700;
-  background: linear-gradient(120deg, #c92a76 0%, #8b3dff 100%);
+
+  background: linear-gradient(120deg, #481d2b 0%, #812f4a 60%, #a64b68 100%);
+
   -webkit-background-clip: text;
   background-clip: text;
+
   color: transparent;
 }
 
 .shopcategory-products .item-price-old {
   font-size: 0.92rem;
-  color: #a0768a;
+
+  color: #a77d8b;
+
   text-decoration: line-through;
 }
 
-/* Optional Load More button styling */
+/* Optional Load More Button */
 .shopcategory-loadmore {
   display: flex;
   justify-content: center;
   align-items: center;
+
   margin: 56px auto 0;
+
   width: 220px;
   height: 54px;
+
   border-radius: 999px;
+
   font-size: 0.98rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  color: #5a1836;
-  background: linear-gradient(135deg, rgba(255, 240, 246, 0.95), rgba(243, 232, 255, 0.9));
-  border: 1.5px solid rgba(225, 29, 116, 0.25);
-  box-shadow: 0 10px 26px rgba(136, 19, 77, 0.08);
+
+  color: #481d2b;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 247, 244, 0.98),
+    rgba(234, 208, 216, 0.75)
+  );
+
+  border: 1.5px solid rgba(129, 47, 74, 0.2);
+
+  box-shadow: 0 10px 26px rgba(72, 29, 43, 0.08);
+
   cursor: pointer;
+
   transition: all 0.28s ease;
 }
 
 .shopcategory-loadmore:hover {
-  color: #ffffff;
-  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
+  color: #fff7f4;
+
+  background: linear-gradient(135deg, #481d2b 0%, #812f4a 100%);
+
   border-color: transparent;
+
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(225, 29, 116, 0.24);
+
+  box-shadow: 0 14px 30px rgba(72, 29, 43, 0.23);
+}
+
+/* LOAD MORE - Capitalized Class */
+.ShopCategory-loadmore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  margin: 56px auto 12px;
+
+  width: 236px;
+  height: 54px;
+
+  border-radius: 999px;
+
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.14rem;
+  font-weight: 600;
+
+  letter-spacing: 0.08em;
+
+  color: #481d2b;
+
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(234, 208, 216, 0.65),
+      transparent 60%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(255, 247, 244, 0.98),
+      rgba(234, 208, 216, 0.75)
+    );
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1.5px solid rgba(129, 47, 74, 0.15);
+
+  box-shadow:
+    0 12px 28px rgba(72, 29, 43, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+  cursor: pointer;
+  user-select: none;
+
+  transition:
+    transform 0.28s ease,
+    box-shadow 0.28s ease,
+    color 0.28s ease,
+    background 0.28s ease;
+}
+
+.ShopCategory-loadmore::after {
+  content: "✦";
+
+  font-size: 0.85rem;
+
+  color: #812f4a;
+
+  transition:
+    transform 0.28s ease,
+    color 0.28s ease;
+}
+
+.ShopCategory-loadmore:hover {
+  color: #fff7f4;
+
+  background: linear-gradient(135deg, #481d2b 0%, #812f4a 65%, #a64b68 100%);
+
+  border-color: transparent;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 16px 34px rgba(72, 29, 43, 0.25);
+}
+
+.ShopCategory-loadmore:hover::after {
+  color: #fff7f4;
+  transform: rotate(25deg) scale(1.1);
+}
+
+.ShopCategory-loadmore:active {
+  transform: translateY(-1px) scale(0.98);
 }
 
 /* Responsive Breakpoints */
@@ -237,61 +413,8 @@
     border-radius: 14px;
   }
 }
-/* LOAD MORE  */
-.ShopCategory-loadmore {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  margin: 56px auto 12px;
-  width: 236px;
-  height: 54px;
-  border-radius: 999px;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.14rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  color: #5a1836;
-  background:
-    radial-gradient(circle at 20% 20%, rgba(255, 182, 213, 0.55), transparent 60%),
-    linear-gradient(135deg, rgba(255, 250, 252, 0.94), rgba(243, 232, 255, 0.88));
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1.5px solid rgba(255, 255, 255, 0.92);
-  box-shadow:
-    0 12px 28px rgba(136, 19, 77, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.95);
-  cursor: pointer;
-  user-select: none;
-  transition: transform 0.28s ease, box-shadow 0.28s ease, color 0.28s ease, background 0.28s ease;
-}
 
-.ShopCategory-loadmore::after {
-  content: '✦';
-  font-size: 0.85rem;
-  color: #c92a76;
-  transition: transform 0.28s ease, color 0.28s ease;
-}
-
-.ShopCategory-loadmore:hover {
-  color: #ffffff;
-  background: linear-gradient(135deg, #e11d74 0%, #a855f7 100%);
-  border-color: transparent;
-  transform: translateY(-3px);
-  box-shadow:
-    0 16px 34px rgba(225, 29, 116, 0.25),
-    0 4px 14px rgba(168, 85, 247, 0.18);
-}
-
-.ShopCategory-loadmore:hover::after {
-  color: #ffffff;
-  transform: rotate(25deg) scale(1.1);
-}
-
-.ShopCategory-loadmore:active {
-  transform: translateY(-1px) scale(0.98);
-}
-
+/* Small Mobile */
 @media (max-width: 576px) {
   .ShopCategory-loadmore {
     width: 200px;
@@ -301,9 +424,22 @@
   }
 }
 
-
 @media (max-width: 480px) {
   .shopcategory-products {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .shopcategory-products .item,
+  .shopcategory-products .item img,
+  .shopcategory-products .item p,
+  .shopcategory-sort,
+  .shopcategory-sort img,
+  .shopcategory-loadmore,
+  .ShopCategory-loadmore,
+  .ShopCategory-loadmore::after {
+    transition: none !important;
   }
 }

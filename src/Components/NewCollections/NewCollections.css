@@ -8,61 +8,112 @@
   max-width: 1320px;
   margin: 72px auto;
   padding: 0 24px;
+
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 14px;
+
   overflow: hidden;
 }
 
+/* Section Heading */
 .new-collections h1 {
   margin: 0;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+
+  font-family: "Cormorant Garamond", Georgia, serif;
   font-size: clamp(2rem, 3.2vw, 2.8rem);
   font-weight: 600;
+
   letter-spacing: 0.08em;
-  color: #2b1622;
+
+  color: #481d2b;
   text-align: center;
 }
 
+/* Decorative Underline */
 .new-collections hr {
   width: 140px;
   height: 4px;
+
   margin: 4px 0 24px;
+
   border: none;
   border-radius: 999px;
-  background: linear-gradient(90deg, #e11d74 0%, #c084fc 100%);
+
+  background: linear-gradient(90deg, #481d2b 0%, #812f4a 55%, #c77f96 100%);
+
+  box-shadow: 0 2px 8px rgba(129, 47, 74, 0.16);
 }
 
+/* Collections Grid */
 .collections {
   width: 100%;
   min-width: 0;
+
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+
   gap: 28px;
   align-items: stretch;
 }
 
+/* Individual Collection Item */
 .collections > .item {
   width: 100%;
   max-width: 100%;
   min-width: 0;
+
   margin: 0;
+
+  transition: transform 0.35s ease;
 }
 
+/* Collection Images */
 .collections .item img {
   display: block;
+
   width: 100%;
   max-width: 100%;
   height: auto;
+
   border-radius: 16px;
+
   object-fit: cover;
+
+  background: #ead0d8;
+
+  box-shadow: 0 5px 18px rgba(72, 29, 43, 0.07);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
 }
 
+/* Premium Image Hover */
+.collections .item:hover img {
+  transform: translateY(-5px);
+
+  box-shadow: 0 14px 30px rgba(72, 29, 43, 0.15);
+}
+
+/* Collection Text */
 .collections .item p {
   margin: 10px 0 6px;
+
   overflow-wrap: anywhere;
   word-break: break-word;
+
+  color: #481d2b;
+
+  font-family: inherit;
+  font-weight: 500;
+
+  transition: color 0.3s ease;
+}
+
+.collections .item:hover p {
+  color: #812f4a;
 }
 
 /* Large laptops / small desktops */
@@ -100,5 +151,18 @@
 
   .collections {
     gap: 14px;
+  }
+
+  .collections .item img {
+    border-radius: 12px;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .collections .item,
+  .collections .item img,
+  .collections .item p {
+    transition: none !important;
   }
 }
